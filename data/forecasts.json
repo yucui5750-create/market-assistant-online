@@ -1473,7 +1473,16 @@
     "stance": "相对偏弱，谨慎",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": 10.9643,
+      "benchmark_return_pct": 1.6784,
+      "excess_pct": 9.2859,
+      "hit": false,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512480,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-10-28-sh515880-30",
@@ -1491,7 +1500,16 @@
     "stance": "相对偏弱，谨慎",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": -0.6479,
+      "benchmark_return_pct": 1.6784,
+      "excess_pct": -2.3264,
+      "hit": true,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh515880,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-10-28-sh512010-30",
@@ -1509,7 +1527,16 @@
     "stance": "相对偏强，观察",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": 3.2,
+      "benchmark_return_pct": 1.6784,
+      "excess_pct": 1.5216,
+      "hit": true,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512010,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-10-28-sh516160-30",
@@ -1527,7 +1554,16 @@
     "stance": "相对偏弱，谨慎",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": -0.9288,
+      "benchmark_return_pct": 1.6784,
+      "excess_pct": -2.6072,
+      "hit": true,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516160,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-10-28-sz159928-30",
@@ -1545,7 +1581,16 @@
     "stance": "相对偏强，观察",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": 6.0606,
+      "benchmark_return_pct": 1.6784,
+      "excess_pct": 4.3822,
+      "hit": true,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159928,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-10-28-sh512800-30",
@@ -1563,7 +1608,16 @@
     "stance": "相对偏强，观察",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": 1.4656,
+      "benchmark_return_pct": 1.6784,
+      "excess_pct": -0.2128,
+      "hit": false,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512800,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-10-28-sh510880-30",
@@ -1581,7 +1635,16 @@
     "stance": "相对偏强，观察",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": -1.3743,
+      "benchmark_return_pct": 1.6784,
+      "excess_pct": -3.0527,
+      "hit": false,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510880,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-10-28-sh512480-60",
@@ -1860,7 +1923,16 @@
     "stance": "相对偏弱，谨慎",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": 16.6667,
+      "benchmark_return_pct": 2.829,
+      "excess_pct": 13.8376,
+      "hit": false,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512480,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-10-29-sh515880-30",
@@ -1878,7 +1950,16 @@
     "stance": "相对偏弱，谨慎",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": 6.4815,
+      "benchmark_return_pct": 2.829,
+      "excess_pct": 3.6525,
+      "hit": false,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh515880,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-10-29-sh512010-30",
@@ -1896,7 +1977,16 @@
     "stance": "相对偏强，观察",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": 2.6525,
+      "benchmark_return_pct": 2.829,
+      "excess_pct": -0.1765,
+      "hit": false,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512010,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-10-29-sh516160-30",
@@ -1914,7 +2004,16 @@
     "stance": "相对偏弱，谨慎",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": 0.7874,
+      "benchmark_return_pct": 2.829,
+      "excess_pct": -2.0416,
+      "hit": true,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516160,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-10-29-sz159928-30",
@@ -1932,7 +2031,16 @@
     "stance": "相对偏强，观察",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": 3.5503,
+      "benchmark_return_pct": 2.829,
+      "excess_pct": 0.7213,
+      "hit": true,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159928,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-10-29-sh512800-30",
@@ -1950,7 +2058,16 @@
     "stance": "相对偏强，观察",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": 0.7839,
+      "benchmark_return_pct": 2.829,
+      "excess_pct": -2.0452,
+      "hit": false,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512800,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-10-29-sh510880-30",
@@ -1968,7 +2085,16 @@
     "stance": "相对偏强，观察",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": -2.5145,
+      "benchmark_return_pct": 2.829,
+      "excess_pct": -5.3435,
+      "hit": false,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510880,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-10-29-sh512480-60",
@@ -8160,7 +8286,16 @@
     "stance": "相对偏弱，谨慎",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": 12.2995,
+      "benchmark_return_pct": 3.9026,
+      "excess_pct": 8.3969,
+      "hit": false,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512480,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-11-20-sh515880-7",
@@ -8178,7 +8313,16 @@
     "stance": "相对偏弱，谨慎",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": 20.7349,
+      "benchmark_return_pct": 3.9026,
+      "excess_pct": 16.8323,
+      "hit": false,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh515880,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-11-20-sh512010-7",
@@ -8196,7 +8340,16 @@
     "stance": "相对偏弱，谨慎",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": 2.1108,
+      "benchmark_return_pct": 3.9026,
+      "excess_pct": -1.7917,
+      "hit": true,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512010,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-11-20-sh516160-7",
@@ -8214,7 +8367,16 @@
     "stance": "相对偏弱，谨慎",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": 3.9524,
+      "benchmark_return_pct": 3.9026,
+      "excess_pct": 0.0498,
+      "hit": false,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516160,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-11-20-sz159928-7",
@@ -8232,7 +8394,16 @@
     "stance": "相对偏强，观察",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": -0.2849,
+      "benchmark_return_pct": 3.9026,
+      "excess_pct": -4.1875,
+      "hit": false,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159928,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-11-20-sh512800-7",
@@ -8250,7 +8421,16 @@
     "stance": "相对偏强，观察",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": -1.7467,
+      "benchmark_return_pct": 3.9026,
+      "excess_pct": -5.6493,
+      "hit": false,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512800,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-11-20-sh510880-7",
@@ -8268,7 +8448,16 @@
     "stance": "相对偏强，观察",
     "benchmark": "sh510300",
     "method": "momentum-v2",
-    "evaluation": null
+    "evaluation": {
+      "date": "2026-11-30",
+      "return_pct": -0.6187,
+      "benchmark_return_pct": 3.9026,
+      "excess_pct": -4.5213,
+      "hit": false,
+      "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510880,day,,,180,qfq",
+      "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+    }
   },
   {
     "id": "2026-11-20-sh512480-30",
@@ -9843,8 +10032,8 @@
     "base_date": "2026-11-27",
     "horizon_days": 7,
     "eligible_from": "2026-11-28",
-    "start_date": null,
-    "due_date": null,
+    "start_date": "2026-11-30",
+    "due_date": "2026-12-07",
     "code": "sh515880",
     "sector": "通信（含光通信，非纯CPO）",
     "horizon": "未来7天",
@@ -9861,8 +10050,8 @@
     "base_date": "2026-11-27",
     "horizon_days": 7,
     "eligible_from": "2026-11-28",
-    "start_date": null,
-    "due_date": null,
+    "start_date": "2026-11-30",
+    "due_date": "2026-12-07",
     "code": "sz159928",
     "sector": "消费",
     "horizon": "未来7天",
@@ -9879,8 +10068,8 @@
     "base_date": "2026-11-27",
     "horizon_days": 7,
     "eligible_from": "2026-11-28",
-    "start_date": null,
-    "due_date": null,
+    "start_date": "2026-11-30",
+    "due_date": "2026-12-07",
     "code": "sh512800",
     "sector": "银行",
     "horizon": "未来7天",
@@ -9897,8 +10086,8 @@
     "base_date": "2026-11-27",
     "horizon_days": 7,
     "eligible_from": "2026-11-28",
-    "start_date": null,
-    "due_date": null,
+    "start_date": "2026-11-30",
+    "due_date": "2026-12-07",
     "code": "sh510880",
     "sector": "红利（策略，不是行业）",
     "horizon": "未来7天",
@@ -9915,8 +10104,8 @@
     "base_date": "2026-11-27",
     "horizon_days": 30,
     "eligible_from": "2026-11-28",
-    "start_date": null,
-    "due_date": null,
+    "start_date": "2026-11-30",
+    "due_date": "2026-12-30",
     "code": "sh512480",
     "sector": "半导体",
     "horizon": "未来1个月（30天）",
@@ -9933,8 +10122,8 @@
     "base_date": "2026-11-27",
     "horizon_days": 30,
     "eligible_from": "2026-11-28",
-    "start_date": null,
-    "due_date": null,
+    "start_date": "2026-11-30",
+    "due_date": "2026-12-30",
     "code": "sh515880",
     "sector": "通信（含光通信，非纯CPO）",
     "horizon": "未来1个月（30天）",
@@ -9951,8 +10140,8 @@
     "base_date": "2026-11-27",
     "horizon_days": 30,
     "eligible_from": "2026-11-28",
-    "start_date": null,
-    "due_date": null,
+    "start_date": "2026-11-30",
+    "due_date": "2026-12-30",
     "code": "sh512010",
     "sector": "医药",
     "horizon": "未来1个月（30天）",
@@ -9969,8 +10158,8 @@
     "base_date": "2026-11-27",
     "horizon_days": 30,
     "eligible_from": "2026-11-28",
-    "start_date": null,
-    "due_date": null,
+    "start_date": "2026-11-30",
+    "due_date": "2026-12-30",
     "code": "sh516160",
     "sector": "新能源",
     "horizon": "未来1个月（30天）",
@@ -9987,8 +10176,8 @@
     "base_date": "2026-11-27",
     "horizon_days": 30,
     "eligible_from": "2026-11-28",
-    "start_date": null,
-    "due_date": null,
+    "start_date": "2026-11-30",
+    "due_date": "2026-12-30",
     "code": "sz159928",
     "sector": "消费",
     "horizon": "未来1个月（30天）",
@@ -10005,8 +10194,8 @@
     "base_date": "2026-11-27",
     "horizon_days": 30,
     "eligible_from": "2026-11-28",
-    "start_date": null,
-    "due_date": null,
+    "start_date": "2026-11-30",
+    "due_date": "2026-12-30",
     "code": "sh510880",
     "sector": "红利（策略，不是行业）",
     "horizon": "未来1个月（30天）",
@@ -10023,8 +10212,8 @@
     "base_date": "2026-11-27",
     "horizon_days": 60,
     "eligible_from": "2026-11-28",
-    "start_date": null,
-    "due_date": null,
+    "start_date": "2026-11-30",
+    "due_date": "2027-01-29",
     "code": "sh512480",
     "sector": "半导体",
     "horizon": "未来2个月（60天）",
@@ -10041,8 +10230,8 @@
     "base_date": "2026-11-27",
     "horizon_days": 60,
     "eligible_from": "2026-11-28",
-    "start_date": null,
-    "due_date": null,
+    "start_date": "2026-11-30",
+    "due_date": "2027-01-29",
     "code": "sh515880",
     "sector": "通信（含光通信，非纯CPO）",
     "horizon": "未来2个月（60天）",
@@ -10059,8 +10248,8 @@
     "base_date": "2026-11-27",
     "horizon_days": 60,
     "eligible_from": "2026-11-28",
-    "start_date": null,
-    "due_date": null,
+    "start_date": "2026-11-30",
+    "due_date": "2027-01-29",
     "code": "sh512010",
     "sector": "医药",
     "horizon": "未来2个月（60天）",
@@ -10077,8 +10266,8 @@
     "base_date": "2026-11-27",
     "horizon_days": 60,
     "eligible_from": "2026-11-28",
-    "start_date": null,
-    "due_date": null,
+    "start_date": "2026-11-30",
+    "due_date": "2027-01-29",
     "code": "sh516160",
     "sector": "新能源",
     "horizon": "未来2个月（60天）",
@@ -10095,8 +10284,8 @@
     "base_date": "2026-11-27",
     "horizon_days": 60,
     "eligible_from": "2026-11-28",
-    "start_date": null,
-    "due_date": null,
+    "start_date": "2026-11-30",
+    "due_date": "2027-01-29",
     "code": "sz159928",
     "sector": "消费",
     "horizon": "未来2个月（60天）",
@@ -10113,8 +10302,8 @@
     "base_date": "2026-11-27",
     "horizon_days": 60,
     "eligible_from": "2026-11-28",
-    "start_date": null,
-    "due_date": null,
+    "start_date": "2026-11-30",
+    "due_date": "2027-01-29",
     "code": "sh512800",
     "sector": "银行",
     "horizon": "未来2个月（60天）",
@@ -10131,6 +10320,330 @@
     "base_date": "2026-11-27",
     "horizon_days": 60,
     "eligible_from": "2026-11-28",
+    "start_date": "2026-11-30",
+    "due_date": "2027-01-29",
+    "code": "sh510880",
+    "sector": "红利（策略，不是行业）",
+    "horizon": "未来2个月（60天）",
+    "direction": "outperform",
+    "stance": "相对偏强，观察",
+    "benchmark": "sh510300",
+    "method": "momentum-v2",
+    "evaluation": null
+  },
+  {
+    "id": "2026-11-30-sh512480-7",
+    "report_id": "baseline-20261130-230746-007440",
+    "registered_at": "2026-11-30T23:07:46.007440+08:00",
+    "base_date": "2026-11-30",
+    "horizon_days": 7,
+    "eligible_from": "2026-12-01",
+    "start_date": null,
+    "due_date": null,
+    "code": "sh512480",
+    "sector": "半导体",
+    "horizon": "未来7天",
+    "direction": "outperform",
+    "stance": "相对偏强，观察",
+    "benchmark": "sh510300",
+    "method": "momentum-v2",
+    "evaluation": null
+  },
+  {
+    "id": "2026-11-30-sh515880-7",
+    "report_id": "baseline-20261130-230746-007440",
+    "registered_at": "2026-11-30T23:07:46.007440+08:00",
+    "base_date": "2026-11-30",
+    "horizon_days": 7,
+    "eligible_from": "2026-12-01",
+    "start_date": null,
+    "due_date": null,
+    "code": "sh515880",
+    "sector": "通信（含光通信，非纯CPO）",
+    "horizon": "未来7天",
+    "direction": "outperform",
+    "stance": "相对偏强，观察",
+    "benchmark": "sh510300",
+    "method": "momentum-v2",
+    "evaluation": null
+  },
+  {
+    "id": "2026-11-30-sh512010-7",
+    "report_id": "baseline-20261130-230746-007440",
+    "registered_at": "2026-11-30T23:07:46.007440+08:00",
+    "base_date": "2026-11-30",
+    "horizon_days": 7,
+    "eligible_from": "2026-12-01",
+    "start_date": null,
+    "due_date": null,
+    "code": "sh512010",
+    "sector": "医药",
+    "horizon": "未来7天",
+    "direction": "underperform",
+    "stance": "相对偏弱，谨慎",
+    "benchmark": "sh510300",
+    "method": "momentum-v2",
+    "evaluation": null
+  },
+  {
+    "id": "2026-11-30-sz159928-7",
+    "report_id": "baseline-20261130-230746-007440",
+    "registered_at": "2026-11-30T23:07:46.007440+08:00",
+    "base_date": "2026-11-30",
+    "horizon_days": 7,
+    "eligible_from": "2026-12-01",
+    "start_date": null,
+    "due_date": null,
+    "code": "sz159928",
+    "sector": "消费",
+    "horizon": "未来7天",
+    "direction": "underperform",
+    "stance": "相对偏弱，谨慎",
+    "benchmark": "sh510300",
+    "method": "momentum-v2",
+    "evaluation": null
+  },
+  {
+    "id": "2026-11-30-sh512800-7",
+    "report_id": "baseline-20261130-230746-007440",
+    "registered_at": "2026-11-30T23:07:46.007440+08:00",
+    "base_date": "2026-11-30",
+    "horizon_days": 7,
+    "eligible_from": "2026-12-01",
+    "start_date": null,
+    "due_date": null,
+    "code": "sh512800",
+    "sector": "银行",
+    "horizon": "未来7天",
+    "direction": "underperform",
+    "stance": "相对偏弱，谨慎",
+    "benchmark": "sh510300",
+    "method": "momentum-v2",
+    "evaluation": null
+  },
+  {
+    "id": "2026-11-30-sh510880-7",
+    "report_id": "baseline-20261130-230746-007440",
+    "registered_at": "2026-11-30T23:07:46.007440+08:00",
+    "base_date": "2026-11-30",
+    "horizon_days": 7,
+    "eligible_from": "2026-12-01",
+    "start_date": null,
+    "due_date": null,
+    "code": "sh510880",
+    "sector": "红利（策略，不是行业）",
+    "horizon": "未来7天",
+    "direction": "underperform",
+    "stance": "相对偏弱，谨慎",
+    "benchmark": "sh510300",
+    "method": "momentum-v2",
+    "evaluation": null
+  },
+  {
+    "id": "2026-11-30-sh512480-30",
+    "report_id": "baseline-20261130-230746-007440",
+    "registered_at": "2026-11-30T23:07:46.007440+08:00",
+    "base_date": "2026-11-30",
+    "horizon_days": 30,
+    "eligible_from": "2026-12-01",
+    "start_date": null,
+    "due_date": null,
+    "code": "sh512480",
+    "sector": "半导体",
+    "horizon": "未来1个月（30天）",
+    "direction": "outperform",
+    "stance": "相对偏强，观察",
+    "benchmark": "sh510300",
+    "method": "momentum-v2",
+    "evaluation": null
+  },
+  {
+    "id": "2026-11-30-sh515880-30",
+    "report_id": "baseline-20261130-230746-007440",
+    "registered_at": "2026-11-30T23:07:46.007440+08:00",
+    "base_date": "2026-11-30",
+    "horizon_days": 30,
+    "eligible_from": "2026-12-01",
+    "start_date": null,
+    "due_date": null,
+    "code": "sh515880",
+    "sector": "通信（含光通信，非纯CPO）",
+    "horizon": "未来1个月（30天）",
+    "direction": "outperform",
+    "stance": "相对偏强，观察",
+    "benchmark": "sh510300",
+    "method": "momentum-v2",
+    "evaluation": null
+  },
+  {
+    "id": "2026-11-30-sh512010-30",
+    "report_id": "baseline-20261130-230746-007440",
+    "registered_at": "2026-11-30T23:07:46.007440+08:00",
+    "base_date": "2026-11-30",
+    "horizon_days": 30,
+    "eligible_from": "2026-12-01",
+    "start_date": null,
+    "due_date": null,
+    "code": "sh512010",
+    "sector": "医药",
+    "horizon": "未来1个月（30天）",
+    "direction": "outperform",
+    "stance": "相对偏强，观察",
+    "benchmark": "sh510300",
+    "method": "momentum-v2",
+    "evaluation": null
+  },
+  {
+    "id": "2026-11-30-sh516160-30",
+    "report_id": "baseline-20261130-230746-007440",
+    "registered_at": "2026-11-30T23:07:46.007440+08:00",
+    "base_date": "2026-11-30",
+    "horizon_days": 30,
+    "eligible_from": "2026-12-01",
+    "start_date": null,
+    "due_date": null,
+    "code": "sh516160",
+    "sector": "新能源",
+    "horizon": "未来1个月（30天）",
+    "direction": "underperform",
+    "stance": "相对偏弱，谨慎",
+    "benchmark": "sh510300",
+    "method": "momentum-v2",
+    "evaluation": null
+  },
+  {
+    "id": "2026-11-30-sh510880-30",
+    "report_id": "baseline-20261130-230746-007440",
+    "registered_at": "2026-11-30T23:07:46.007440+08:00",
+    "base_date": "2026-11-30",
+    "horizon_days": 30,
+    "eligible_from": "2026-12-01",
+    "start_date": null,
+    "due_date": null,
+    "code": "sh510880",
+    "sector": "红利（策略，不是行业）",
+    "horizon": "未来1个月（30天）",
+    "direction": "underperform",
+    "stance": "相对偏弱，谨慎",
+    "benchmark": "sh510300",
+    "method": "momentum-v2",
+    "evaluation": null
+  },
+  {
+    "id": "2026-11-30-sh512480-60",
+    "report_id": "baseline-20261130-230746-007440",
+    "registered_at": "2026-11-30T23:07:46.007440+08:00",
+    "base_date": "2026-11-30",
+    "horizon_days": 60,
+    "eligible_from": "2026-12-01",
+    "start_date": null,
+    "due_date": null,
+    "code": "sh512480",
+    "sector": "半导体",
+    "horizon": "未来2个月（60天）",
+    "direction": "underperform",
+    "stance": "相对偏弱，谨慎",
+    "benchmark": "sh510300",
+    "method": "momentum-v2",
+    "evaluation": null
+  },
+  {
+    "id": "2026-11-30-sh515880-60",
+    "report_id": "baseline-20261130-230746-007440",
+    "registered_at": "2026-11-30T23:07:46.007440+08:00",
+    "base_date": "2026-11-30",
+    "horizon_days": 60,
+    "eligible_from": "2026-12-01",
+    "start_date": null,
+    "due_date": null,
+    "code": "sh515880",
+    "sector": "通信（含光通信，非纯CPO）",
+    "horizon": "未来2个月（60天）",
+    "direction": "underperform",
+    "stance": "相对偏弱，谨慎",
+    "benchmark": "sh510300",
+    "method": "momentum-v2",
+    "evaluation": null
+  },
+  {
+    "id": "2026-11-30-sh512010-60",
+    "report_id": "baseline-20261130-230746-007440",
+    "registered_at": "2026-11-30T23:07:46.007440+08:00",
+    "base_date": "2026-11-30",
+    "horizon_days": 60,
+    "eligible_from": "2026-12-01",
+    "start_date": null,
+    "due_date": null,
+    "code": "sh512010",
+    "sector": "医药",
+    "horizon": "未来2个月（60天）",
+    "direction": "outperform",
+    "stance": "相对偏强，观察",
+    "benchmark": "sh510300",
+    "method": "momentum-v2",
+    "evaluation": null
+  },
+  {
+    "id": "2026-11-30-sh516160-60",
+    "report_id": "baseline-20261130-230746-007440",
+    "registered_at": "2026-11-30T23:07:46.007440+08:00",
+    "base_date": "2026-11-30",
+    "horizon_days": 60,
+    "eligible_from": "2026-12-01",
+    "start_date": null,
+    "due_date": null,
+    "code": "sh516160",
+    "sector": "新能源",
+    "horizon": "未来2个月（60天）",
+    "direction": "underperform",
+    "stance": "相对偏弱，谨慎",
+    "benchmark": "sh510300",
+    "method": "momentum-v2",
+    "evaluation": null
+  },
+  {
+    "id": "2026-11-30-sz159928-60",
+    "report_id": "baseline-20261130-230746-007440",
+    "registered_at": "2026-11-30T23:07:46.007440+08:00",
+    "base_date": "2026-11-30",
+    "horizon_days": 60,
+    "eligible_from": "2026-12-01",
+    "start_date": null,
+    "due_date": null,
+    "code": "sz159928",
+    "sector": "消费",
+    "horizon": "未来2个月（60天）",
+    "direction": "outperform",
+    "stance": "相对偏强，观察",
+    "benchmark": "sh510300",
+    "method": "momentum-v2",
+    "evaluation": null
+  },
+  {
+    "id": "2026-11-30-sh512800-60",
+    "report_id": "baseline-20261130-230746-007440",
+    "registered_at": "2026-11-30T23:07:46.007440+08:00",
+    "base_date": "2026-11-30",
+    "horizon_days": 60,
+    "eligible_from": "2026-12-01",
+    "start_date": null,
+    "due_date": null,
+    "code": "sh512800",
+    "sector": "银行",
+    "horizon": "未来2个月（60天）",
+    "direction": "outperform",
+    "stance": "相对偏强，观察",
+    "benchmark": "sh510300",
+    "method": "momentum-v2",
+    "evaluation": null
+  },
+  {
+    "id": "2026-11-30-sh510880-60",
+    "report_id": "baseline-20261130-230746-007440",
+    "registered_at": "2026-11-30T23:07:46.007440+08:00",
+    "base_date": "2026-11-30",
+    "horizon_days": 60,
+    "eligible_from": "2026-12-01",
     "start_date": null,
     "due_date": null,
     "code": "sh510880",

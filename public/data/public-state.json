@@ -1,8 +1,445 @@
 {
   "schema_version": 1,
-  "published_at": "2026-11-29T21:09:33.040770+08:00",
-  "server_time": "2026-11-29T21:09:33.040770+08:00",
+  "published_at": "2026-11-30T23:07:49.517985+08:00",
+  "server_time": "2026-11-30T23:07:49.517985+08:00",
   "reports": [
+    {
+      "id": "baseline-20261130-230746-007440",
+      "title": "行情与行业观察 · 自动数据版",
+      "as_of": "2026-11-30T23:07:46.007440+08:00",
+      "type": "数据更新",
+      "summary": "已更新公开指数与ETF行情。下方是可复核的趋势基线；完整投研还需核验新闻、业绩与估值；本页不假装已完成这些核验。",
+      "market": [
+        {
+          "code": "sh000001",
+          "name": "上证指数",
+          "value": 3674.49,
+          "change_pct": 1.89,
+          "as_of": "2026-11-30T16:14:27+08:00",
+          "source_url": "https://qt.gtimg.cn/q=sh000001",
+          "source": "腾讯财经公开行情",
+          "historical": false,
+          "stale": false,
+          "status": "通过时点检查（非交易所直连）"
+        },
+        {
+          "code": "sz399001",
+          "name": "深证成指",
+          "value": 11153.74,
+          "change_pct": 3.14,
+          "as_of": "2026-11-30T16:14:03+08:00",
+          "source_url": "https://qt.gtimg.cn/q=sz399001",
+          "source": "腾讯财经公开行情",
+          "historical": false,
+          "stale": false,
+          "status": "通过时点检查（非交易所直连）"
+        },
+        {
+          "code": "sz399006",
+          "name": "创业板指",
+          "value": 2542.18,
+          "change_pct": 4.02,
+          "as_of": "2026-11-30T16:14:18+08:00",
+          "source_url": "https://qt.gtimg.cn/q=sz399006",
+          "source": "腾讯财经公开行情",
+          "historical": false,
+          "stale": false,
+          "status": "通过时点检查（非交易所直连）"
+        },
+        {
+          "code": "sh000300",
+          "name": "沪深300",
+          "value": 4114.32,
+          "change_pct": 1.26,
+          "as_of": "2026-11-30T16:14:09+08:00",
+          "source_url": "https://qt.gtimg.cn/q=sh000300",
+          "source": "腾讯财经公开行情",
+          "historical": false,
+          "stale": false,
+          "status": "通过时点检查（非交易所直连）"
+        },
+        {
+          "code": "sh512480",
+          "name": "半导体ETF国联安",
+          "value": 0.843,
+          "change_pct": 10.05,
+          "as_of": "2026-11-30T16:14:51+08:00",
+          "source_url": "https://qt.gtimg.cn/q=sh512480",
+          "source": "腾讯财经公开行情",
+          "historical": false,
+          "stale": false,
+          "status": "通过时点检查（非交易所直连）"
+        },
+        {
+          "code": "sh515880",
+          "name": "通信ETF国泰",
+          "value": 0.457,
+          "change_pct": 8.55,
+          "as_of": "2026-11-30T16:14:56+08:00",
+          "source_url": "https://qt.gtimg.cn/q=sh515880",
+          "source": "腾讯财经公开行情",
+          "historical": false,
+          "stale": false,
+          "status": "通过时点检查（非交易所直连）"
+        },
+        {
+          "code": "sh512010",
+          "name": "医药ETF易方达",
+          "value": 0.387,
+          "change_pct": -0.26,
+          "as_of": "2026-11-30T16:15:00+08:00",
+          "source_url": "https://qt.gtimg.cn/q=sh512010",
+          "source": "腾讯财经公开行情",
+          "historical": false,
+          "stale": false,
+          "status": "通过时点检查（非交易所直连）"
+        },
+        {
+          "code": "sh516160",
+          "name": "新能源ETF南方",
+          "value": 1.917,
+          "change_pct": 2.24,
+          "as_of": "2026-11-30T16:14:38+08:00",
+          "source_url": "https://qt.gtimg.cn/q=sh516160",
+          "source": "腾讯财经公开行情",
+          "historical": false,
+          "stale": false,
+          "status": "通过时点检查（非交易所直连）"
+        },
+        {
+          "code": "sz159928",
+          "name": "消费ETF汇添富",
+          "value": 0.695,
+          "change_pct": 0.0,
+          "as_of": "2026-11-30T16:14:54+08:00",
+          "source_url": "https://qt.gtimg.cn/q=sz159928",
+          "source": "腾讯财经公开行情",
+          "historical": false,
+          "stale": false,
+          "status": "通过时点检查（非交易所直连）"
+        },
+        {
+          "code": "sh512800",
+          "name": "银行ETF华宝",
+          "value": 0.902,
+          "change_pct": -1.2,
+          "as_of": "2026-11-30T16:14:40+08:00",
+          "source_url": "https://qt.gtimg.cn/q=sh512800",
+          "source": "腾讯财经公开行情",
+          "historical": false,
+          "stale": false,
+          "status": "通过时点检查（非交易所直连）"
+        },
+        {
+          "code": "sh510880",
+          "name": "红利ETF华泰柏瑞",
+          "value": 3.373,
+          "change_pct": -0.65,
+          "as_of": "2026-11-30T16:14:59+08:00",
+          "source_url": "https://qt.gtimg.cn/q=sh510880",
+          "source": "腾讯财经公开行情",
+          "historical": false,
+          "stale": false,
+          "status": "通过时点检查（非交易所直连）"
+        },
+        {
+          "code": "sz159941",
+          "name": "纳指ETF广发",
+          "value": 1.6,
+          "change_pct": 1.85,
+          "as_of": "2026-11-30T16:14:21+08:00",
+          "source_url": "https://qt.gtimg.cn/q=sz159941",
+          "source": "腾讯财经公开行情",
+          "historical": false,
+          "stale": false,
+          "status": "通过时点检查（非交易所直连）"
+        },
+        {
+          "code": "sh510300",
+          "name": "沪深300ETF华泰柏瑞",
+          "value": 4.183,
+          "change_pct": 0.5,
+          "as_of": "2026-11-30T16:14:54+08:00",
+          "source_url": "https://qt.gtimg.cn/q=sh510300",
+          "source": "腾讯财经公开行情",
+          "historical": false,
+          "stale": false,
+          "status": "通过时点检查（非交易所直连）"
+        }
+      ],
+      "outlooks": [
+        {
+          "horizon": "未来7天",
+          "sector": "半导体",
+          "stance": "相对偏强，观察",
+          "rationale": "截至2026-11-30，代理ETF过去5个完整交易日涨跌+12.30%，相对沪深300ETF为+8.40个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sh512480",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512480,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来7天",
+          "sector": "通信（含光通信，非纯CPO）",
+          "stance": "相对偏强，观察",
+          "rationale": "截至2026-11-30，代理ETF过去5个完整交易日涨跌+20.73%，相对沪深300ETF为+16.83个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sh515880",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh515880,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来7天",
+          "sector": "医药",
+          "stance": "相对偏弱，谨慎",
+          "rationale": "截至2026-11-30，代理ETF过去5个完整交易日涨跌+2.11%，相对沪深300ETF为-1.79个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sh512010",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512010,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来7天",
+          "sector": "新能源",
+          "stance": "暂不判断",
+          "rationale": "截至2026-11-30，代理ETF过去5个完整交易日涨跌+3.95%，相对沪深300ETF为+0.05个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sh516160",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516160,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来7天",
+          "sector": "消费",
+          "stance": "相对偏弱，谨慎",
+          "rationale": "截至2026-11-30，代理ETF过去5个完整交易日涨跌-0.28%，相对沪深300ETF为-4.19个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sz159928",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159928,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来7天",
+          "sector": "银行",
+          "stance": "相对偏弱，谨慎",
+          "rationale": "截至2026-11-30，代理ETF过去5个完整交易日涨跌-1.75%，相对沪深300ETF为-5.65个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sh512800",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512800,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来7天",
+          "sector": "红利（策略，不是行业）",
+          "stance": "相对偏弱，谨慎",
+          "rationale": "截至2026-11-30，代理ETF过去5个完整交易日涨跌-0.62%，相对沪深300ETF为-4.52个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sh510880",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510880,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来1个月（30天）",
+          "sector": "半导体",
+          "stance": "相对偏强，观察",
+          "rationale": "截至2026-11-30，代理ETF过去20个完整交易日涨跌+13.82%，相对沪深300ETF为+11.50个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sh512480",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512480,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来1个月（30天）",
+          "sector": "通信（含光通信，非纯CPO）",
+          "stance": "相对偏强，观察",
+          "rationale": "截至2026-11-30，代理ETF过去20个完整交易日涨跌+5.75%，相对沪深300ETF为+3.42个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sh515880",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh515880,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来1个月（30天）",
+          "sector": "医药",
+          "stance": "相对偏强，观察",
+          "rationale": "截至2026-11-30，代理ETF过去20个完整交易日涨跌+3.48%，相对沪深300ETF为+1.15个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sh512010",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512010,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来1个月（30天）",
+          "sector": "新能源",
+          "stance": "相对偏弱，谨慎",
+          "rationale": "截至2026-11-30，代理ETF过去20个完整交易日涨跌-1.64%，相对沪深300ETF为-3.96个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sh516160",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516160,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来1个月（30天）",
+          "sector": "消费",
+          "stance": "暂不判断",
+          "rationale": "截至2026-11-30，代理ETF过去20个完整交易日涨跌+1.45%，相对沪深300ETF为-0.88个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sz159928",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159928,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来1个月（30天）",
+          "sector": "银行",
+          "stance": "暂不判断",
+          "rationale": "截至2026-11-30，代理ETF过去20个完整交易日涨跌+1.69%，相对沪深300ETF为-0.63个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sh512800",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512800,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来1个月（30天）",
+          "sector": "红利（策略，不是行业）",
+          "stance": "相对偏弱，谨慎",
+          "rationale": "截至2026-11-30，代理ETF过去20个完整交易日涨跌-1.95%，相对沪深300ETF为-4.27个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sh510880",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510880,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来2个月（60天）",
+          "sector": "半导体",
+          "stance": "相对偏弱，谨慎",
+          "rationale": "截至2026-11-30，代理ETF过去40个完整交易日涨跌-14.29%，相对沪深300ETF为-8.92个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sh512480",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512480,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来2个月（60天）",
+          "sector": "通信（含光通信，非纯CPO）",
+          "stance": "相对偏弱，谨慎",
+          "rationale": "截至2026-11-30，代理ETF过去40个完整交易日涨跌-26.63%，相对沪深300ETF为-21.27个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sh515880",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh515880,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来2个月（60天）",
+          "sector": "医药",
+          "stance": "相对偏强，观察",
+          "rationale": "截至2026-11-30，代理ETF过去40个完整交易日涨跌+2.93%，相对沪深300ETF为+8.29个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sh512010",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512010,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来2个月（60天）",
+          "sector": "新能源",
+          "stance": "相对偏弱，谨慎",
+          "rationale": "截至2026-11-30，代理ETF过去40个完整交易日涨跌-12.81%，相对沪深300ETF为-7.44个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sh516160",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516160,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来2个月（60天）",
+          "sector": "消费",
+          "stance": "相对偏强，观察",
+          "rationale": "截至2026-11-30，代理ETF过去40个完整交易日涨跌+8.53%，相对沪深300ETF为+13.89个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sz159928",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159928,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来2个月（60天）",
+          "sector": "银行",
+          "stance": "相对偏强，观察",
+          "rationale": "截至2026-11-30，代理ETF过去40个完整交易日涨跌+7.78%，相对沪深300ETF为+13.15个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sh512800",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512800,day,,,180,qfq"
+        },
+        {
+          "horizon": "未来2个月（60天）",
+          "sector": "红利（策略，不是行业）",
+          "stance": "相对偏强，观察",
+          "rationale": "截至2026-11-30，代理ETF过去40个完整交易日涨跌+0.93%，相对沪深300ETF为+6.29个百分点。仅作趋势延续研究假设。",
+          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
+          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
+          "code": "sh510880",
+          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510880,day,,,180,qfq"
+        }
+      ],
+      "sources": [
+        {
+          "title": "腾讯财经公开行情（第三方，需复核）",
+          "url": "https://qt.gtimg.cn/q=sh000001,sz399001,sz399006,sh000300,sh512480,sh515880,sh512010,sh516160,sz159928,sh512800,sh510880,sz159941,sh510300",
+          "as_of": "2026-11-30T23:07:46.007440+08:00"
+        },
+        {
+          "title": "医药 历史价格",
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512010,day,,,180,qfq",
+          "as_of": "2026-11-30"
+        },
+        {
+          "title": "半导体 历史价格",
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512480,day,,,180,qfq",
+          "as_of": "2026-11-30"
+        },
+        {
+          "title": "通信（含光通信，非纯CPO） 历史价格",
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh515880,day,,,180,qfq",
+          "as_of": "2026-11-30"
+        },
+        {
+          "title": "新能源 历史价格",
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516160,day,,,180,qfq",
+          "as_of": "2026-11-30"
+        },
+        {
+          "title": "消费 历史价格",
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159928,day,,,180,qfq",
+          "as_of": "2026-11-30"
+        },
+        {
+          "title": "银行 历史价格",
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512800,day,,,180,qfq",
+          "as_of": "2026-11-30"
+        },
+        {
+          "title": "sh510300 历史价格",
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510300,day,,,180,qfq",
+          "as_of": "2026-11-30"
+        },
+        {
+          "title": "纳指QDII（场内价格，非纳指本身） 历史价格",
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159941,day,,,180,qfq",
+          "as_of": "2026-11-30"
+        },
+        {
+          "title": "红利（策略，不是行业） 历史价格",
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510880,day,,,180,qfq",
+          "as_of": "2026-11-30"
+        }
+      ],
+      "limitations": [
+        "本报告由公开行情和透明趋势规则生成，不是完整投研或买卖指令，不承诺90%准确率。",
+        "未来7/30/60天是自然日预测窗口；过去5/20/40交易日仅为观察窗口，二者不可混淆。",
+        "相对偏强可能仍然下跌；相对偏弱也可能上涨。样本仅含列出的代理ETF，不是全市场行业排名。",
+        "通信ETF不是纯CPO；红利是投资策略；QDII场内价格含汇率/溢价影响，未纳入A股行业强弱评分。",
+        "本报告仅讨论公开代理ETF，不读取任何用户的实际持仓或盈亏。",
+        "行情保留来源原始时间；非当前日数据是最近交易日记录，不能称为今日实时。"
+      ]
+    },
     {
       "id": "baseline-20261129-210925-311033",
       "title": "行情与行业观察 · 自动数据版",
@@ -12675,443 +13112,6 @@
         "本报告仅讨论公开代理ETF，不读取任何用户的实际持仓或盈亏。",
         "行情保留来源原始时间；非当前日数据是最近交易日记录，不能称为今日实时。"
       ]
-    },
-    {
-      "id": "baseline-20261031-181736-633045",
-      "title": "行情与行业观察 · 自动数据版",
-      "as_of": "2026-10-31T18:17:36.633045+08:00",
-      "type": "数据更新",
-      "summary": "已更新公开指数与ETF行情。下方是可复核的趋势基线；完整投研还需核验新闻、业绩与估值；本页不假装已完成这些核验。",
-      "market": [
-        {
-          "code": "sh000001",
-          "name": "上证指数",
-          "value": 3599.02,
-          "change_pct": -1.44,
-          "as_of": "2026-10-30T16:14:00+08:00",
-          "source_url": "https://qt.gtimg.cn/q=sh000001",
-          "source": "腾讯财经公开行情",
-          "historical": true,
-          "stale": true,
-          "status": "历史/延迟数据，请核对原始时间"
-        },
-        {
-          "code": "sz399001",
-          "name": "深证成指",
-          "value": 10833.78,
-          "change_pct": -2.73,
-          "as_of": "2026-10-30T16:14:18+08:00",
-          "source_url": "https://qt.gtimg.cn/q=sz399001",
-          "source": "腾讯财经公开行情",
-          "historical": true,
-          "stale": true,
-          "status": "历史/延迟数据，请核对原始时间"
-        },
-        {
-          "code": "sz399006",
-          "name": "创业板指",
-          "value": 2413.63,
-          "change_pct": -4.13,
-          "as_of": "2026-10-30T16:14:33+08:00",
-          "source_url": "https://qt.gtimg.cn/q=sz399006",
-          "source": "腾讯财经公开行情",
-          "historical": true,
-          "stale": true,
-          "status": "历史/延迟数据，请核对原始时间"
-        },
-        {
-          "code": "sh000300",
-          "name": "沪深300",
-          "value": 3985.5,
-          "change_pct": -1.39,
-          "as_of": "2026-10-30T16:14:12+08:00",
-          "source_url": "https://qt.gtimg.cn/q=sh000300",
-          "source": "腾讯财经公开行情",
-          "historical": true,
-          "stale": true,
-          "status": "历史/延迟数据，请核对原始时间"
-        },
-        {
-          "code": "sh512480",
-          "name": "半导体ETF国联安",
-          "value": 0.72,
-          "change_pct": -4.89,
-          "as_of": "2026-10-30T16:14:44+08:00",
-          "source_url": "https://qt.gtimg.cn/q=sh512480",
-          "source": "腾讯财经公开行情",
-          "historical": true,
-          "stale": true,
-          "status": "历史/延迟数据，请核对原始时间"
-        },
-        {
-          "code": "sh515880",
-          "name": "通信ETF国泰",
-          "value": 0.432,
-          "change_pct": -6.7,
-          "as_of": "2026-10-30T16:14:46+08:00",
-          "source_url": "https://qt.gtimg.cn/q=sh515880",
-          "source": "腾讯财经公开行情",
-          "historical": true,
-          "stale": true,
-          "status": "历史/延迟数据，请核对原始时间"
-        },
-        {
-          "code": "sh512010",
-          "name": "医药ETF易方达",
-          "value": 0.377,
-          "change_pct": 0.53,
-          "as_of": "2026-10-30T16:15:00+08:00",
-          "source_url": "https://qt.gtimg.cn/q=sh512010",
-          "source": "腾讯财经公开行情",
-          "historical": true,
-          "stale": true,
-          "status": "历史/延迟数据，请核对原始时间"
-        },
-        {
-          "code": "sh516160",
-          "name": "新能源ETF南方",
-          "value": 1.905,
-          "change_pct": -1.7,
-          "as_of": "2026-10-30T16:15:00+08:00",
-          "source_url": "https://qt.gtimg.cn/q=sh516160",
-          "source": "腾讯财经公开行情",
-          "historical": true,
-          "stale": true,
-          "status": "历史/延迟数据，请核对原始时间"
-        },
-        {
-          "code": "sz159928",
-          "name": "消费ETF汇添富",
-          "value": 0.676,
-          "change_pct": 2.42,
-          "as_of": "2026-10-30T16:14:45+08:00",
-          "source_url": "https://qt.gtimg.cn/q=sz159928",
-          "source": "腾讯财经公开行情",
-          "historical": true,
-          "stale": true,
-          "status": "历史/延迟数据，请核对原始时间"
-        },
-        {
-          "code": "sh512800",
-          "name": "银行ETF华宝",
-          "value": 0.893,
-          "change_pct": 0.68,
-          "as_of": "2026-10-30T16:14:51+08:00",
-          "source_url": "https://qt.gtimg.cn/q=sh512800",
-          "source": "腾讯财经公开行情",
-          "historical": true,
-          "stale": true,
-          "status": "历史/延迟数据，请核对原始时间"
-        },
-        {
-          "code": "sh510880",
-          "name": "红利ETF华泰柏瑞",
-          "value": 3.46,
-          "change_pct": 1.17,
-          "as_of": "2026-10-30T16:14:51+08:00",
-          "source_url": "https://qt.gtimg.cn/q=sh510880",
-          "source": "腾讯财经公开行情",
-          "historical": true,
-          "stale": true,
-          "status": "历史/延迟数据，请核对原始时间"
-        },
-        {
-          "code": "sz159941",
-          "name": "纳指ETF广发",
-          "value": 1.649,
-          "change_pct": -2.43,
-          "as_of": "2026-10-30T16:14:57+08:00",
-          "source_url": "https://qt.gtimg.cn/q=sz159941",
-          "source": "腾讯财经公开行情",
-          "historical": true,
-          "stale": true,
-          "status": "历史/延迟数据，请核对原始时间"
-        },
-        {
-          "code": "sh510300",
-          "name": "沪深300ETF华泰柏瑞",
-          "value": 4.065,
-          "change_pct": -1.12,
-          "as_of": "2026-10-30T16:14:47+08:00",
-          "source_url": "https://qt.gtimg.cn/q=sh510300",
-          "source": "腾讯财经公开行情",
-          "historical": true,
-          "stale": true,
-          "status": "历史/延迟数据，请核对原始时间"
-        }
-      ],
-      "outlooks": [
-        {
-          "horizon": "未来7天",
-          "sector": "半导体",
-          "stance": "相对偏弱，谨慎",
-          "rationale": "截至2026-10-30，代理ETF过去5个完整交易日涨跌-13.88%，相对沪深300ETF为-11.17个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sh512480",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512480,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来7天",
-          "sector": "通信（含光通信，非纯CPO）",
-          "stance": "相对偏弱，谨慎",
-          "rationale": "截至2026-10-30，代理ETF过去5个完整交易日涨跌-15.95%，相对沪深300ETF为-13.25个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sh515880",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh515880,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来7天",
-          "sector": "医药",
-          "stance": "相对偏强，观察",
-          "rationale": "截至2026-10-30，代理ETF过去5个完整交易日涨跌+0.27%，相对沪深300ETF为+2.97个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sh512010",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512010,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来7天",
-          "sector": "新能源",
-          "stance": "相对偏弱，谨慎",
-          "rationale": "截至2026-10-30，代理ETF过去5个完整交易日涨跌-4.85%，相对沪深300ETF为-2.14个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sh516160",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516160,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来7天",
-          "sector": "消费",
-          "stance": "相对偏强，观察",
-          "rationale": "截至2026-10-30，代理ETF过去5个完整交易日涨跌+1.96%，相对沪深300ETF为+4.67个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sz159928",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159928,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来7天",
-          "sector": "银行",
-          "stance": "相对偏强，观察",
-          "rationale": "截至2026-10-30，代理ETF过去5个完整交易日涨跌+5.18%，相对沪深300ETF为+7.89个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sh512800",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512800,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来7天",
-          "sector": "红利（策略，不是行业）",
-          "stance": "相对偏强，观察",
-          "rationale": "截至2026-10-30，代理ETF过去5个完整交易日涨跌+4.53%，相对沪深300ETF为+7.24个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sh510880",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510880,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来1个月（30天）",
-          "sector": "半导体",
-          "stance": "相对偏弱，谨慎",
-          "rationale": "截至2026-10-30，代理ETF过去20个完整交易日涨跌-29.62%，相对沪深300ETF为-19.65个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sh512480",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512480,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来1个月（30天）",
-          "sector": "通信（含光通信，非纯CPO）",
-          "stance": "相对偏弱，谨慎",
-          "rationale": "截至2026-10-30，代理ETF过去20个完整交易日涨跌-36.38%，相对沪深300ETF为-26.41个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sh515880",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh515880,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来1个月（30天）",
-          "sector": "医药",
-          "stance": "相对偏强，观察",
-          "rationale": "截至2026-10-30，代理ETF过去20个完整交易日涨跌+0.53%，相对沪深300ETF为+10.50个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sh512010",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512010,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来1个月（30天）",
-          "sector": "新能源",
-          "stance": "相对偏弱，谨慎",
-          "rationale": "截至2026-10-30，代理ETF过去20个完整交易日涨跌-15.89%，相对沪深300ETF为-5.93个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sh516160",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516160,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来1个月（30天）",
-          "sector": "消费",
-          "stance": "相对偏强，观察",
-          "rationale": "截至2026-10-30，代理ETF过去20个完整交易日涨跌+4.64%，相对沪深300ETF为+14.61个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sz159928",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159928,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来1个月（30天）",
-          "sector": "银行",
-          "stance": "相对偏强，观察",
-          "rationale": "截至2026-10-30，代理ETF过去20个完整交易日涨跌+6.44%，相对沪深300ETF为+16.40个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sh512800",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512800,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来1个月（30天）",
-          "sector": "红利（策略，不是行业）",
-          "stance": "相对偏强，观察",
-          "rationale": "截至2026-10-30，代理ETF过去20个完整交易日涨跌+3.07%，相对沪深300ETF为+13.03个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sh510880",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510880,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来2个月（60天）",
-          "sector": "半导体",
-          "stance": "相对偏弱，谨慎",
-          "rationale": "截至2026-10-30，代理ETF过去40个完整交易日涨跌-32.27%，相对沪深300ETF为-18.92个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sh512480",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512480,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来2个月（60天）",
-          "sector": "通信（含光通信，非纯CPO）",
-          "stance": "相对偏弱，谨慎",
-          "rationale": "截至2026-10-30，代理ETF过去40个完整交易日涨跌-36.28%，相对沪深300ETF为-22.94个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sh515880",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh515880,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来2个月（60天）",
-          "sector": "医药",
-          "stance": "相对偏强，观察",
-          "rationale": "截至2026-10-30，代理ETF过去40个完整交易日涨跌-2.33%，相对沪深300ETF为+11.01个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sh512010",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512010,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来2个月（60天）",
-          "sector": "新能源",
-          "stance": "相对偏弱，谨慎",
-          "rationale": "截至2026-10-30，代理ETF过去40个完整交易日涨跌-23.56%，相对沪深300ETF为-10.21个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sh516160",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516160,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来2个月（60天）",
-          "sector": "消费",
-          "stance": "相对偏强，观察",
-          "rationale": "截至2026-10-30，代理ETF过去40个完整交易日涨跌+1.65%，相对沪深300ETF为+15.00个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sz159928",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159928,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来2个月（60天）",
-          "sector": "银行",
-          "stance": "相对偏强，观察",
-          "rationale": "截至2026-10-30，代理ETF过去40个完整交易日涨跌+9.04%，相对沪深300ETF为+22.38个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sh512800",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512800,day,,,180,qfq"
-        },
-        {
-          "horizon": "未来2个月（60天）",
-          "sector": "红利（策略，不是行业）",
-          "stance": "相对偏强，观察",
-          "rationale": "截至2026-10-30，代理ETF过去40个完整交易日涨跌+0.17%，相对沪深300ETF为+13.52个百分点。仅作趋势延续研究假设。",
-          "invalidation": "相对强弱逆转、公司业绩或政策出现反向证据时，本判断失效；今日涨幅不等于未来回报。",
-          "confidence": "低：仅价格趋势，尚未加入基本面与估值核验；未验证预测能力",
-          "code": "sh510880",
-          "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510880,day,,,180,qfq"
-        }
-      ],
-      "sources": [
-        {
-          "title": "腾讯财经公开行情（第三方，需复核）",
-          "url": "https://qt.gtimg.cn/q=sh000001,sz399001,sz399006,sh000300,sh512480,sh515880,sh512010,sh516160,sz159928,sh512800,sh510880,sz159941,sh510300",
-          "as_of": "2026-10-31T18:17:36.633045+08:00"
-        },
-        {
-          "title": "通信（含光通信，非纯CPO） 历史价格",
-          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh515880,day,,,180,qfq",
-          "as_of": "2026-10-30"
-        },
-        {
-          "title": "半导体 历史价格",
-          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512480,day,,,180,qfq",
-          "as_of": "2026-10-30"
-        },
-        {
-          "title": "医药 历史价格",
-          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512010,day,,,180,qfq",
-          "as_of": "2026-10-30"
-        },
-        {
-          "title": "银行 历史价格",
-          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512800,day,,,180,qfq",
-          "as_of": "2026-10-30"
-        },
-        {
-          "title": "消费 历史价格",
-          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159928,day,,,180,qfq",
-          "as_of": "2026-10-30"
-        },
-        {
-          "title": "新能源 历史价格",
-          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516160,day,,,180,qfq",
-          "as_of": "2026-10-30"
-        },
-        {
-          "title": "红利（策略，不是行业） 历史价格",
-          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510880,day,,,180,qfq",
-          "as_of": "2026-10-30"
-        },
-        {
-          "title": "sh510300 历史价格",
-          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510300,day,,,180,qfq",
-          "as_of": "2026-10-30"
-        },
-        {
-          "title": "纳指QDII（场内价格，非纳指本身） 历史价格",
-          "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159941,day,,,180,qfq",
-          "as_of": "2026-10-30"
-        }
-      ],
-      "limitations": [
-        "本报告由公开行情和透明趋势规则生成，不是完整投研或买卖指令，不承诺90%准确率。",
-        "未来7/30/60天是自然日预测窗口；过去5/20/40交易日仅为观察窗口，二者不可混淆。",
-        "相对偏强可能仍然下跌；相对偏弱也可能上涨。样本仅含列出的代理ETF，不是全市场行业排名。",
-        "通信ETF不是纯CPO；红利是投资策略；QDII场内价格含汇率/溢价影响，未纳入A股行业强弱评分。",
-        "本报告仅讨论公开代理ETF，不读取任何用户的实际持仓或盈亏。",
-        "行情保留来源原始时间；非当前日数据是最近交易日记录，不能称为今日实时。"
-      ]
     }
   ],
   "forecasts": [
@@ -14589,7 +14589,16 @@
       "stance": "相对偏弱，谨慎",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": 10.9643,
+        "benchmark_return_pct": 1.6784,
+        "excess_pct": 9.2859,
+        "hit": false,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512480,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-10-28-sh515880-30",
@@ -14607,7 +14616,16 @@
       "stance": "相对偏弱，谨慎",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": -0.6479,
+        "benchmark_return_pct": 1.6784,
+        "excess_pct": -2.3264,
+        "hit": true,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh515880,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-10-28-sh512010-30",
@@ -14625,7 +14643,16 @@
       "stance": "相对偏强，观察",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": 3.2,
+        "benchmark_return_pct": 1.6784,
+        "excess_pct": 1.5216,
+        "hit": true,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512010,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-10-28-sh516160-30",
@@ -14643,7 +14670,16 @@
       "stance": "相对偏弱，谨慎",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": -0.9288,
+        "benchmark_return_pct": 1.6784,
+        "excess_pct": -2.6072,
+        "hit": true,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516160,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-10-28-sz159928-30",
@@ -14661,7 +14697,16 @@
       "stance": "相对偏强，观察",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": 6.0606,
+        "benchmark_return_pct": 1.6784,
+        "excess_pct": 4.3822,
+        "hit": true,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159928,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-10-28-sh512800-30",
@@ -14679,7 +14724,16 @@
       "stance": "相对偏强，观察",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": 1.4656,
+        "benchmark_return_pct": 1.6784,
+        "excess_pct": -0.2128,
+        "hit": false,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512800,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-10-28-sh510880-30",
@@ -14697,7 +14751,16 @@
       "stance": "相对偏强，观察",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": -1.3743,
+        "benchmark_return_pct": 1.6784,
+        "excess_pct": -3.0527,
+        "hit": false,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510880,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-10-28-sh512480-60",
@@ -14976,7 +15039,16 @@
       "stance": "相对偏弱，谨慎",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": 16.6667,
+        "benchmark_return_pct": 2.829,
+        "excess_pct": 13.8376,
+        "hit": false,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512480,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-10-29-sh515880-30",
@@ -14994,7 +15066,16 @@
       "stance": "相对偏弱，谨慎",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": 6.4815,
+        "benchmark_return_pct": 2.829,
+        "excess_pct": 3.6525,
+        "hit": false,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh515880,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-10-29-sh512010-30",
@@ -15012,7 +15093,16 @@
       "stance": "相对偏强，观察",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": 2.6525,
+        "benchmark_return_pct": 2.829,
+        "excess_pct": -0.1765,
+        "hit": false,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512010,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-10-29-sh516160-30",
@@ -15030,7 +15120,16 @@
       "stance": "相对偏弱，谨慎",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": 0.7874,
+        "benchmark_return_pct": 2.829,
+        "excess_pct": -2.0416,
+        "hit": true,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516160,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-10-29-sz159928-30",
@@ -15048,7 +15147,16 @@
       "stance": "相对偏强，观察",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": 3.5503,
+        "benchmark_return_pct": 2.829,
+        "excess_pct": 0.7213,
+        "hit": true,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159928,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-10-29-sh512800-30",
@@ -15066,7 +15174,16 @@
       "stance": "相对偏强，观察",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": 0.7839,
+        "benchmark_return_pct": 2.829,
+        "excess_pct": -2.0452,
+        "hit": false,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512800,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-10-29-sh510880-30",
@@ -15084,7 +15201,16 @@
       "stance": "相对偏强，观察",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": -2.5145,
+        "benchmark_return_pct": 2.829,
+        "excess_pct": -5.3435,
+        "hit": false,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510880,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-10-29-sh512480-60",
@@ -21276,7 +21402,16 @@
       "stance": "相对偏弱，谨慎",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": 12.2995,
+        "benchmark_return_pct": 3.9026,
+        "excess_pct": 8.3969,
+        "hit": false,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512480,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-11-20-sh515880-7",
@@ -21294,7 +21429,16 @@
       "stance": "相对偏弱，谨慎",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": 20.7349,
+        "benchmark_return_pct": 3.9026,
+        "excess_pct": 16.8323,
+        "hit": false,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh515880,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-11-20-sh512010-7",
@@ -21312,7 +21456,16 @@
       "stance": "相对偏弱，谨慎",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": 2.1108,
+        "benchmark_return_pct": 3.9026,
+        "excess_pct": -1.7917,
+        "hit": true,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512010,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-11-20-sh516160-7",
@@ -21330,7 +21483,16 @@
       "stance": "相对偏弱，谨慎",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": 3.9524,
+        "benchmark_return_pct": 3.9026,
+        "excess_pct": 0.0498,
+        "hit": false,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh516160,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-11-20-sz159928-7",
@@ -21348,7 +21510,16 @@
       "stance": "相对偏强，观察",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": -0.2849,
+        "benchmark_return_pct": 3.9026,
+        "excess_pct": -4.1875,
+        "hit": false,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz159928,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-11-20-sh512800-7",
@@ -21366,7 +21537,16 @@
       "stance": "相对偏强，观察",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": -1.7467,
+        "benchmark_return_pct": 3.9026,
+        "excess_pct": -5.6493,
+        "hit": false,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh512800,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-11-20-sh510880-7",
@@ -21384,7 +21564,16 @@
       "stance": "相对偏强，观察",
       "benchmark": "sh510300",
       "method": "momentum-v2",
-      "evaluation": null
+      "evaluation": {
+        "date": "2026-11-30",
+        "return_pct": -0.6187,
+        "benchmark_return_pct": 3.9026,
+        "excess_pct": -4.5213,
+        "hit": false,
+        "evaluated_at": "2026-11-30T23:07:46.007440+08:00",
+        "source_url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh510880,day,,,180,qfq",
+        "method": "登记后首个完整基准交易日收盘作为起点；到期日（非交易日按基准顺延）收盘。标的缺当天则不评分。分子分母用同次前复权序列；未扣费用。"
+      }
     },
     {
       "id": "2026-11-20-sh512480-30",
@@ -22959,8 +23148,8 @@
       "base_date": "2026-11-27",
       "horizon_days": 7,
       "eligible_from": "2026-11-28",
-      "start_date": null,
-      "due_date": null,
+      "start_date": "2026-11-30",
+      "due_date": "2026-12-07",
       "code": "sh515880",
       "sector": "通信（含光通信，非纯CPO）",
       "horizon": "未来7天",
@@ -22977,8 +23166,8 @@
       "base_date": "2026-11-27",
       "horizon_days": 7,
       "eligible_from": "2026-11-28",
-      "start_date": null,
-      "due_date": null,
+      "start_date": "2026-11-30",
+      "due_date": "2026-12-07",
       "code": "sz159928",
       "sector": "消费",
       "horizon": "未来7天",
@@ -22995,8 +23184,8 @@
       "base_date": "2026-11-27",
       "horizon_days": 7,
       "eligible_from": "2026-11-28",
-      "start_date": null,
-      "due_date": null,
+      "start_date": "2026-11-30",
+      "due_date": "2026-12-07",
       "code": "sh512800",
       "sector": "银行",
       "horizon": "未来7天",
@@ -23013,8 +23202,8 @@
       "base_date": "2026-11-27",
       "horizon_days": 7,
       "eligible_from": "2026-11-28",
-      "start_date": null,
-      "due_date": null,
+      "start_date": "2026-11-30",
+      "due_date": "2026-12-07",
       "code": "sh510880",
       "sector": "红利（策略，不是行业）",
       "horizon": "未来7天",
@@ -23031,8 +23220,8 @@
       "base_date": "2026-11-27",
       "horizon_days": 30,
       "eligible_from": "2026-11-28",
-      "start_date": null,
-      "due_date": null,
+      "start_date": "2026-11-30",
+      "due_date": "2026-12-30",
       "code": "sh512480",
       "sector": "半导体",
       "horizon": "未来1个月（30天）",
@@ -23049,8 +23238,8 @@
       "base_date": "2026-11-27",
       "horizon_days": 30,
       "eligible_from": "2026-11-28",
-      "start_date": null,
-      "due_date": null,
+      "start_date": "2026-11-30",
+      "due_date": "2026-12-30",
       "code": "sh515880",
       "sector": "通信（含光通信，非纯CPO）",
       "horizon": "未来1个月（30天）",
@@ -23067,8 +23256,8 @@
       "base_date": "2026-11-27",
       "horizon_days": 30,
       "eligible_from": "2026-11-28",
-      "start_date": null,
-      "due_date": null,
+      "start_date": "2026-11-30",
+      "due_date": "2026-12-30",
       "code": "sh512010",
       "sector": "医药",
       "horizon": "未来1个月（30天）",
@@ -23085,8 +23274,8 @@
       "base_date": "2026-11-27",
       "horizon_days": 30,
       "eligible_from": "2026-11-28",
-      "start_date": null,
-      "due_date": null,
+      "start_date": "2026-11-30",
+      "due_date": "2026-12-30",
       "code": "sh516160",
       "sector": "新能源",
       "horizon": "未来1个月（30天）",
@@ -23103,8 +23292,8 @@
       "base_date": "2026-11-27",
       "horizon_days": 30,
       "eligible_from": "2026-11-28",
-      "start_date": null,
-      "due_date": null,
+      "start_date": "2026-11-30",
+      "due_date": "2026-12-30",
       "code": "sz159928",
       "sector": "消费",
       "horizon": "未来1个月（30天）",
@@ -23121,8 +23310,8 @@
       "base_date": "2026-11-27",
       "horizon_days": 30,
       "eligible_from": "2026-11-28",
-      "start_date": null,
-      "due_date": null,
+      "start_date": "2026-11-30",
+      "due_date": "2026-12-30",
       "code": "sh510880",
       "sector": "红利（策略，不是行业）",
       "horizon": "未来1个月（30天）",
@@ -23139,8 +23328,8 @@
       "base_date": "2026-11-27",
       "horizon_days": 60,
       "eligible_from": "2026-11-28",
-      "start_date": null,
-      "due_date": null,
+      "start_date": "2026-11-30",
+      "due_date": "2027-01-29",
       "code": "sh512480",
       "sector": "半导体",
       "horizon": "未来2个月（60天）",
@@ -23157,8 +23346,8 @@
       "base_date": "2026-11-27",
       "horizon_days": 60,
       "eligible_from": "2026-11-28",
-      "start_date": null,
-      "due_date": null,
+      "start_date": "2026-11-30",
+      "due_date": "2027-01-29",
       "code": "sh515880",
       "sector": "通信（含光通信，非纯CPO）",
       "horizon": "未来2个月（60天）",
@@ -23175,8 +23364,8 @@
       "base_date": "2026-11-27",
       "horizon_days": 60,
       "eligible_from": "2026-11-28",
-      "start_date": null,
-      "due_date": null,
+      "start_date": "2026-11-30",
+      "due_date": "2027-01-29",
       "code": "sh512010",
       "sector": "医药",
       "horizon": "未来2个月（60天）",
@@ -23193,8 +23382,8 @@
       "base_date": "2026-11-27",
       "horizon_days": 60,
       "eligible_from": "2026-11-28",
-      "start_date": null,
-      "due_date": null,
+      "start_date": "2026-11-30",
+      "due_date": "2027-01-29",
       "code": "sh516160",
       "sector": "新能源",
       "horizon": "未来2个月（60天）",
@@ -23211,8 +23400,8 @@
       "base_date": "2026-11-27",
       "horizon_days": 60,
       "eligible_from": "2026-11-28",
-      "start_date": null,
-      "due_date": null,
+      "start_date": "2026-11-30",
+      "due_date": "2027-01-29",
       "code": "sz159928",
       "sector": "消费",
       "horizon": "未来2个月（60天）",
@@ -23229,8 +23418,8 @@
       "base_date": "2026-11-27",
       "horizon_days": 60,
       "eligible_from": "2026-11-28",
-      "start_date": null,
-      "due_date": null,
+      "start_date": "2026-11-30",
+      "due_date": "2027-01-29",
       "code": "sh512800",
       "sector": "银行",
       "horizon": "未来2个月（60天）",
@@ -23247,6 +23436,330 @@
       "base_date": "2026-11-27",
       "horizon_days": 60,
       "eligible_from": "2026-11-28",
+      "start_date": "2026-11-30",
+      "due_date": "2027-01-29",
+      "code": "sh510880",
+      "sector": "红利（策略，不是行业）",
+      "horizon": "未来2个月（60天）",
+      "direction": "outperform",
+      "stance": "相对偏强，观察",
+      "benchmark": "sh510300",
+      "method": "momentum-v2",
+      "evaluation": null
+    },
+    {
+      "id": "2026-11-30-sh512480-7",
+      "report_id": "baseline-20261130-230746-007440",
+      "registered_at": "2026-11-30T23:07:46.007440+08:00",
+      "base_date": "2026-11-30",
+      "horizon_days": 7,
+      "eligible_from": "2026-12-01",
+      "start_date": null,
+      "due_date": null,
+      "code": "sh512480",
+      "sector": "半导体",
+      "horizon": "未来7天",
+      "direction": "outperform",
+      "stance": "相对偏强，观察",
+      "benchmark": "sh510300",
+      "method": "momentum-v2",
+      "evaluation": null
+    },
+    {
+      "id": "2026-11-30-sh515880-7",
+      "report_id": "baseline-20261130-230746-007440",
+      "registered_at": "2026-11-30T23:07:46.007440+08:00",
+      "base_date": "2026-11-30",
+      "horizon_days": 7,
+      "eligible_from": "2026-12-01",
+      "start_date": null,
+      "due_date": null,
+      "code": "sh515880",
+      "sector": "通信（含光通信，非纯CPO）",
+      "horizon": "未来7天",
+      "direction": "outperform",
+      "stance": "相对偏强，观察",
+      "benchmark": "sh510300",
+      "method": "momentum-v2",
+      "evaluation": null
+    },
+    {
+      "id": "2026-11-30-sh512010-7",
+      "report_id": "baseline-20261130-230746-007440",
+      "registered_at": "2026-11-30T23:07:46.007440+08:00",
+      "base_date": "2026-11-30",
+      "horizon_days": 7,
+      "eligible_from": "2026-12-01",
+      "start_date": null,
+      "due_date": null,
+      "code": "sh512010",
+      "sector": "医药",
+      "horizon": "未来7天",
+      "direction": "underperform",
+      "stance": "相对偏弱，谨慎",
+      "benchmark": "sh510300",
+      "method": "momentum-v2",
+      "evaluation": null
+    },
+    {
+      "id": "2026-11-30-sz159928-7",
+      "report_id": "baseline-20261130-230746-007440",
+      "registered_at": "2026-11-30T23:07:46.007440+08:00",
+      "base_date": "2026-11-30",
+      "horizon_days": 7,
+      "eligible_from": "2026-12-01",
+      "start_date": null,
+      "due_date": null,
+      "code": "sz159928",
+      "sector": "消费",
+      "horizon": "未来7天",
+      "direction": "underperform",
+      "stance": "相对偏弱，谨慎",
+      "benchmark": "sh510300",
+      "method": "momentum-v2",
+      "evaluation": null
+    },
+    {
+      "id": "2026-11-30-sh512800-7",
+      "report_id": "baseline-20261130-230746-007440",
+      "registered_at": "2026-11-30T23:07:46.007440+08:00",
+      "base_date": "2026-11-30",
+      "horizon_days": 7,
+      "eligible_from": "2026-12-01",
+      "start_date": null,
+      "due_date": null,
+      "code": "sh512800",
+      "sector": "银行",
+      "horizon": "未来7天",
+      "direction": "underperform",
+      "stance": "相对偏弱，谨慎",
+      "benchmark": "sh510300",
+      "method": "momentum-v2",
+      "evaluation": null
+    },
+    {
+      "id": "2026-11-30-sh510880-7",
+      "report_id": "baseline-20261130-230746-007440",
+      "registered_at": "2026-11-30T23:07:46.007440+08:00",
+      "base_date": "2026-11-30",
+      "horizon_days": 7,
+      "eligible_from": "2026-12-01",
+      "start_date": null,
+      "due_date": null,
+      "code": "sh510880",
+      "sector": "红利（策略，不是行业）",
+      "horizon": "未来7天",
+      "direction": "underperform",
+      "stance": "相对偏弱，谨慎",
+      "benchmark": "sh510300",
+      "method": "momentum-v2",
+      "evaluation": null
+    },
+    {
+      "id": "2026-11-30-sh512480-30",
+      "report_id": "baseline-20261130-230746-007440",
+      "registered_at": "2026-11-30T23:07:46.007440+08:00",
+      "base_date": "2026-11-30",
+      "horizon_days": 30,
+      "eligible_from": "2026-12-01",
+      "start_date": null,
+      "due_date": null,
+      "code": "sh512480",
+      "sector": "半导体",
+      "horizon": "未来1个月（30天）",
+      "direction": "outperform",
+      "stance": "相对偏强，观察",
+      "benchmark": "sh510300",
+      "method": "momentum-v2",
+      "evaluation": null
+    },
+    {
+      "id": "2026-11-30-sh515880-30",
+      "report_id": "baseline-20261130-230746-007440",
+      "registered_at": "2026-11-30T23:07:46.007440+08:00",
+      "base_date": "2026-11-30",
+      "horizon_days": 30,
+      "eligible_from": "2026-12-01",
+      "start_date": null,
+      "due_date": null,
+      "code": "sh515880",
+      "sector": "通信（含光通信，非纯CPO）",
+      "horizon": "未来1个月（30天）",
+      "direction": "outperform",
+      "stance": "相对偏强，观察",
+      "benchmark": "sh510300",
+      "method": "momentum-v2",
+      "evaluation": null
+    },
+    {
+      "id": "2026-11-30-sh512010-30",
+      "report_id": "baseline-20261130-230746-007440",
+      "registered_at": "2026-11-30T23:07:46.007440+08:00",
+      "base_date": "2026-11-30",
+      "horizon_days": 30,
+      "eligible_from": "2026-12-01",
+      "start_date": null,
+      "due_date": null,
+      "code": "sh512010",
+      "sector": "医药",
+      "horizon": "未来1个月（30天）",
+      "direction": "outperform",
+      "stance": "相对偏强，观察",
+      "benchmark": "sh510300",
+      "method": "momentum-v2",
+      "evaluation": null
+    },
+    {
+      "id": "2026-11-30-sh516160-30",
+      "report_id": "baseline-20261130-230746-007440",
+      "registered_at": "2026-11-30T23:07:46.007440+08:00",
+      "base_date": "2026-11-30",
+      "horizon_days": 30,
+      "eligible_from": "2026-12-01",
+      "start_date": null,
+      "due_date": null,
+      "code": "sh516160",
+      "sector": "新能源",
+      "horizon": "未来1个月（30天）",
+      "direction": "underperform",
+      "stance": "相对偏弱，谨慎",
+      "benchmark": "sh510300",
+      "method": "momentum-v2",
+      "evaluation": null
+    },
+    {
+      "id": "2026-11-30-sh510880-30",
+      "report_id": "baseline-20261130-230746-007440",
+      "registered_at": "2026-11-30T23:07:46.007440+08:00",
+      "base_date": "2026-11-30",
+      "horizon_days": 30,
+      "eligible_from": "2026-12-01",
+      "start_date": null,
+      "due_date": null,
+      "code": "sh510880",
+      "sector": "红利（策略，不是行业）",
+      "horizon": "未来1个月（30天）",
+      "direction": "underperform",
+      "stance": "相对偏弱，谨慎",
+      "benchmark": "sh510300",
+      "method": "momentum-v2",
+      "evaluation": null
+    },
+    {
+      "id": "2026-11-30-sh512480-60",
+      "report_id": "baseline-20261130-230746-007440",
+      "registered_at": "2026-11-30T23:07:46.007440+08:00",
+      "base_date": "2026-11-30",
+      "horizon_days": 60,
+      "eligible_from": "2026-12-01",
+      "start_date": null,
+      "due_date": null,
+      "code": "sh512480",
+      "sector": "半导体",
+      "horizon": "未来2个月（60天）",
+      "direction": "underperform",
+      "stance": "相对偏弱，谨慎",
+      "benchmark": "sh510300",
+      "method": "momentum-v2",
+      "evaluation": null
+    },
+    {
+      "id": "2026-11-30-sh515880-60",
+      "report_id": "baseline-20261130-230746-007440",
+      "registered_at": "2026-11-30T23:07:46.007440+08:00",
+      "base_date": "2026-11-30",
+      "horizon_days": 60,
+      "eligible_from": "2026-12-01",
+      "start_date": null,
+      "due_date": null,
+      "code": "sh515880",
+      "sector": "通信（含光通信，非纯CPO）",
+      "horizon": "未来2个月（60天）",
+      "direction": "underperform",
+      "stance": "相对偏弱，谨慎",
+      "benchmark": "sh510300",
+      "method": "momentum-v2",
+      "evaluation": null
+    },
+    {
+      "id": "2026-11-30-sh512010-60",
+      "report_id": "baseline-20261130-230746-007440",
+      "registered_at": "2026-11-30T23:07:46.007440+08:00",
+      "base_date": "2026-11-30",
+      "horizon_days": 60,
+      "eligible_from": "2026-12-01",
+      "start_date": null,
+      "due_date": null,
+      "code": "sh512010",
+      "sector": "医药",
+      "horizon": "未来2个月（60天）",
+      "direction": "outperform",
+      "stance": "相对偏强，观察",
+      "benchmark": "sh510300",
+      "method": "momentum-v2",
+      "evaluation": null
+    },
+    {
+      "id": "2026-11-30-sh516160-60",
+      "report_id": "baseline-20261130-230746-007440",
+      "registered_at": "2026-11-30T23:07:46.007440+08:00",
+      "base_date": "2026-11-30",
+      "horizon_days": 60,
+      "eligible_from": "2026-12-01",
+      "start_date": null,
+      "due_date": null,
+      "code": "sh516160",
+      "sector": "新能源",
+      "horizon": "未来2个月（60天）",
+      "direction": "underperform",
+      "stance": "相对偏弱，谨慎",
+      "benchmark": "sh510300",
+      "method": "momentum-v2",
+      "evaluation": null
+    },
+    {
+      "id": "2026-11-30-sz159928-60",
+      "report_id": "baseline-20261130-230746-007440",
+      "registered_at": "2026-11-30T23:07:46.007440+08:00",
+      "base_date": "2026-11-30",
+      "horizon_days": 60,
+      "eligible_from": "2026-12-01",
+      "start_date": null,
+      "due_date": null,
+      "code": "sz159928",
+      "sector": "消费",
+      "horizon": "未来2个月（60天）",
+      "direction": "outperform",
+      "stance": "相对偏强，观察",
+      "benchmark": "sh510300",
+      "method": "momentum-v2",
+      "evaluation": null
+    },
+    {
+      "id": "2026-11-30-sh512800-60",
+      "report_id": "baseline-20261130-230746-007440",
+      "registered_at": "2026-11-30T23:07:46.007440+08:00",
+      "base_date": "2026-11-30",
+      "horizon_days": 60,
+      "eligible_from": "2026-12-01",
+      "start_date": null,
+      "due_date": null,
+      "code": "sh512800",
+      "sector": "银行",
+      "horizon": "未来2个月（60天）",
+      "direction": "outperform",
+      "stance": "相对偏强，观察",
+      "benchmark": "sh510300",
+      "method": "momentum-v2",
+      "evaluation": null
+    },
+    {
+      "id": "2026-11-30-sh510880-60",
+      "report_id": "baseline-20261130-230746-007440",
+      "registered_at": "2026-11-30T23:07:46.007440+08:00",
+      "base_date": "2026-11-30",
+      "horizon_days": 60,
+      "eligible_from": "2026-12-01",
       "start_date": null,
       "due_date": null,
       "code": "sh510880",
@@ -23260,27 +23773,27 @@
     }
   ],
   "stats": {
-    "evaluated": 135,
-    "hits": 67,
-    "accuracy_pct": 49.6,
-    "pending": 361,
+    "evaluated": 156,
+    "hits": 74,
+    "accuracy_pct": 47.4,
+    "pending": 358,
     "by_horizon": {
       "7": {
-        "evaluated": 114,
-        "hits": 46
+        "evaluated": 121,
+        "hits": 47
       },
       "30": {
-        "evaluated": 21,
-        "hits": 21
+        "evaluated": 35,
+        "hits": 27
       },
       "60": {
         "evaluated": 0,
         "hits": 0
       }
     },
-    "due_unavailable": 14,
-    "awaiting_start": 17,
-    "coverage_pct": 90.6,
+    "due_unavailable": 0,
+    "awaiting_start": 18,
+    "coverage_pct": 100.0,
     "note": "命中指代理ETF是否相对沪深300跑赢/跑输；不是赚钱概率。准确率仅针对可评估样本，到期缺数据另列；重叠样本不独立，未验证90%。"
   },
   "settings": {
